@@ -1,0 +1,21 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Model caches
+.cache/
+huggingface_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
